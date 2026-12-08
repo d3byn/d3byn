@@ -24,11 +24,12 @@
 
 <h2 align="center">About Me</h2>
 
-<img align="right" src="./assets/developer.jpeg" width="280" alt="Developer Illustration"/>
+<!--<img align="right" src="./assets/developer.jpeg" width="280" alt="Developer Illustration"/>
+-->
 
 Hi, I'm **Debayan** , a software engineer with a strong inclination towards **backend development**, currently expanding my skills in **AI/ML**.
 
-My core interest lies in designing well-structured APIs, dependable data pipelines, and scalable systems that remain maintainable as they grow. Alongside this, I'm actively learning AI/ML and applying it to practical, real-world products.
+My core interest lies in designing well-structured APIs, dependable data pipelines, scalable and efficient systems that remain maintainable as they grow. Alongside this I'm actively learning AI/ML and applying it to practical and real-world products.
 
 ### Currently Working On
 
@@ -43,7 +44,6 @@ My core interest lies in designing well-structured APIs, dependable data pipelin
 
 - **AI/ML fundamentals** and their practical application
 - **Retrieval-Augmented Generation (RAG)** and techniques to improve accuracy
-- **LangGraph** for building structured, agent-style pipelines
 - **Backend engineering practices**: clean architecture, testing, and production readiness
 
 ### Goal
