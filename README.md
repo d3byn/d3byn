@@ -33,12 +33,19 @@ My core interest lies in designing well-structured APIs, dependable data pipelin
 
 ### Currently Working On
 
-**[Cortex](https://github.com/d3byn/Cortex)**: a document intelligence platform for question answering over custom documents.
+**[LazyTriage](https://github.com/lazydevs-in/LazyTriage)**: a GitHub agent that turns issues into merge-ready PRs.
 
-- Hybrid retrieval combining semantic and keyword search
-- Cross-encoder reranking for more relevant results
-- LLM-powered answer generation
-- FastAPI backend with a Streamlit frontend
+- Using TypeScript, Node.js, the GitHub API and the Cursor Agent SDK
+- Running all answers through my own trained model with no external LLM API calls
+- Reading issues, scoping the change and picking the right files to touch
+- Implementing the fix with tests, then opening a PR with a clear summary
+- Handling review feedback in-thread so the PR stays ready to merge
+
+**[GeoVision](https://github.com/lazydevs-in/GeoVision)**: satellite green-cover mapping for Kolkata wards and years.
+
+- Using Python, Google Earth Engine, Streamlit and scikit-learn / PyTorch
+- Building NDVI / vegetation layers from Earth Engine imagery
+- Training and evaluating a green-cover model on labeled tiles
 
 ### Currently Learning
 
